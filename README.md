@@ -1,54 +1,72 @@
 # My First Repo — C++ Fundamentals
 
-![Language](https://img.shields.io/badge/Language-C%2B%2B-0D1117?style=for-the-badge&logo=cplusplus&logoColor=D4AF37&labelColor=161B22)
-![Focus](https://img.shields.io/badge/Focus-Control%20Flow%20%26%20I%2FO-0D1117?style=for-the-badge&labelColor=161B22&color=D4AF37)
-
-My introductory C++ practice repository from Computer Science studies at **Universiti Teknologi Malaysia (UTM)**. It explores core C++ console input/output, data types, conditional branching, and control-flow syntax.
+![Language](https://img.shields.io/badge/Language-C%2B%2B-0F172A?style=for-the-badge&logo=cplusplus&logoColor=38BDF8&labelColor=1E293B)
+![Focus](https://img.shields.io/badge/Focus-Control%20Flow%20%26%20Console%20I%2FO-0F172A?style=for-the-badge&labelColor=1E293B&color=38BDF8)
+![Stage](https://img.shields.io/badge/Stage-Beginner%20Practice-0F172A?style=for-the-badge&labelColor=1E293B&color=94A3B8)
 
 ---
+
+## Project Overview
+
+This is my introductory **C++** practice repository created while learning core programming fundamentals as a Software Engineering student at **Universiti Teknologi Malaysia (UTM)**.
+
+The repository contains `mohammed.cpp`, a beginner console program that takes a user's CGPA as input, evaluates it with conditional statements, and includes commented reference notes on standard C++ control-flow constructs.
+
+## Features
+
+- **Interactive Console Input & Output:** Prompts the user for a numeric CGPA value (`double`) using `std::cin` and prints feedback via `std::cout`.
+- **Conditional Branching:** Demonstrates `if`, `else if`, and `else` decision logic based on the entered value.
+- **Control-Flow Reference Notes:** Preserves commented syntax templates for `switch` statements as well as `for`, `while`, and `do-while` loops for quick study reference.
+
+## Technologies Used
+
+- **Language:** C++ (Standard I/O Library `<iostream>`)
+- **Compiler:** GCC (`g++`) or Clang (`clang++`)
+- **Version Control:** Git & GitHub
 
 ## Project Structure
 
 ```text
 My_First_Repo/
-├── mohammed.cpp   # Interactive CGPA conditional evaluator & control-flow reference notes
+├── mohammed.cpp   # Original C++ CGPA branching program & control-flow study notes
 └── README.md      # Project documentation
 ```
 
-## What's Inside (`mohammed.cpp`)
-
-- **Console I/O:** Reads a user's CGPA (`double`) from standard input (`std::cin`) and prints feedback (`std::cout`).
-- **Conditional Branching:** Demonstrates `if`, `else if`, and `else` decision logic.
-- **Control-Flow Reference Notes:** Includes commented templates for `switch` statements and `for`, `while`, and `do-while` loops for quick syntax review.
-
-## How to Compile & Run
+## Instructions for Compiling and Running the Code
 
 ### Prerequisites
 - A C++ compiler such as `g++` (GCC) or `clang++`
 
-### Build & Execute
+### Compile & Run
 ```bash
-# Clone the repository
+# 1. Clone the repository
 git clone https://github.com/abdurahman-sulthan/My_First_Repo.git
 cd My_First_Repo
 
-# Compile the program
+# 2. Compile the source file
 g++ mohammed.cpp -o cgpa_checker
 
-# Run (Linux / macOS)
+# 3. Run the executable (Linux / macOS)
 ./cgpa_checker
 
-# Run (Windows)
+# 3. Run the executable (Windows)
 cgpa_checker.exe
 ```
 
-## Example Usage
-
+### Example Output
 ```text
 Enter your CGPA: 3.75
 you are good
 ```
 
+## Learning Objectives
+
+- Practice basic C++ program structure (`#include <iostream>`, `int main()`, `return 0`).
+- Understand fundamental variables and data types (`int`, `double`).
+- Apply conditional logic (`if`, `else if`, `else`) to handle user input.
+- Familiarize with C++ looping and branching syntax (`switch`, `for`, `while`, `do-while`).
+- Practice managing and documenting a source-code repository with Git and GitHub.
+
 ---
 
-*Built by [Abdurahman Sulthan](https://github.com/abdurahman-sulthan) — Computer Science Student at UTM.*
+*Maintained by [Abdurahman Sulthan](https://github.com/abdurahman-sulthan) (`A. Al-Sharabi`) — Software Engineering Student at UTM.*
