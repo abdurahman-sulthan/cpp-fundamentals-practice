@@ -1,0 +1,48 @@
+# Compiled object files
+*.o
+*.obj
+*.slo
+*.lo
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Compiled dynamic and static libraries
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+*.lai
+*.la
+
+# Compiled executables and local build outputs
+*.exe
+*.out
+*.app
+a.out
+cgpa_checker
+
+# Debug symbols
+*.pdb
+*.ilk
+*.dSYM/
+
+# Common build directories
+build/
+bin/
+obj/
+out/
+cmake-build-*/
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system metadata files
+.DS_Store
+Thumbs.db
