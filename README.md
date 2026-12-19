@@ -3,6 +3,7 @@
 ![Primary Language: C++](https://img.shields.io/badge/Language-C%2B%2B-0F172A?style=for-the-badge&logo=cplusplus&logoColor=38BDF8&labelColor=1E293B)
 ![Focus: Control Flow and Console I/O](https://img.shields.io/badge/Focus-Control%20Flow%20%26%20Console%20I%2FO-0F172A?style=for-the-badge&labelColor=1E293B&color=38BDF8)
 ![Project Status: Beginner Practice](https://img.shields.io/badge/Status-Beginner%20Practice-0F172A?style=for-the-badge&labelColor=1E293B&color=94A3B8)
+![License: MIT](https://img.shields.io/badge/License-MIT-0F172A?style=for-the-badge&labelColor=1E293B&color=38BDF8)
 
 ## Project Overview
 
@@ -28,13 +29,14 @@ It contains [`abdurahman_sulthan.cpp`](./abdurahman_sulthan.cpp), an introductor
 cpp-fundamentals-practice/
 ├── abdurahman_sulthan.cpp   # Original beginner C++ source file (preserved for self-improvement)
 ├── .gitignore               # Ignores compiled binaries, build artifacts, and temporary files
+├── LICENSE                  # MIT License
 └── README.md                # Project documentation
 ```
 
 ## Compiling and Running
 
 ### Prerequisites
-- A C++ compiler such as `g++` (GCC) or `clang++`
+- A C++ compiler such as `g++` (GCC) or `clang++` (on Fedora Linux: `sudo dnf install gcc-c++`)
 
 ### Build & Execute
 ```bash
@@ -42,8 +44,8 @@ cpp-fundamentals-practice/
 git clone https://github.com/abdurahman-sulthan/cpp-fundamentals-practice.git
 cd cpp-fundamentals-practice
 
-# Compile
-g++ abdurahman_sulthan.cpp -o cgpa_checker
+# Compile with warnings enabled
+g++ -Wall -Wextra abdurahman_sulthan.cpp -o cgpa_checker
 
 # Run (Linux / macOS)
 ./cgpa_checker
@@ -63,7 +65,7 @@ you are good
 - Practice basic C++ program structure (`#include <iostream>`, `int main()`, `return 0`).
 - Work with fundamental data types (`int`, `double`) and console I/O.
 - Practice conditional branching (`if`, `else if`, `else`) and review loop/switch syntax.
-- Practice version control hygiene (`.gitignore`, clear commits, and documentation) with Git and GitHub.
+- Practice version control hygiene (`.gitignore`, open-source licensing, clear commits, and documentation) with Git and GitHub.
 
 ## Known Limitations & Planned Improvements
 
@@ -73,6 +75,10 @@ This repository reflects beginner coursework practice rather than a finished sof
 - **Incomplete Conditional Logic:** Evaluates `cgpa > 3` and `cgpa == 2`, leaving other valid numeric values (such as `2.5` or `3.0`) to fall into the generic `else` branch.
 - **Unused Variable:** Declares `int m = 0;` without using it.
 - **Input Validation:** Does not yet handle non-numeric input errors on `std::cin`.
+
+## License
+
+This repository is licensed under the [MIT License](./LICENSE).
 
 ---
 
